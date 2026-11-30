@@ -19,8 +19,7 @@ import { APP_ROUTE_NAMES } from "./constants/routeNames.js";
   <router-link :to="{ name: APP_ROUTE_NAMES.ACCESS_DENIED }"
     >Access Denied</router-link
   ><br />
-  <router-link :to="{ name: APP_ROUTE_NAMES.NOT_FOUND }">Not Found</router-link
-  ><br />
+
   <router-link :to="{ name: APP_ROUTE_NAMES.PRODUCT_CREATE }"
     >Create Product</router-link
   ><br />

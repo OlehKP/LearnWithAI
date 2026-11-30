@@ -1,13 +1,13 @@
 import { createRouter, createWebHistory } from "vue-router";
 import { APP_ROUTE_NAMES } from "../constants/routeNames.js";
-import Home from "../views/Home/Home.vue";
+import Home from "../views/home/Home.vue";
 import SignIn from "../views/auth/SignIn.vue";
 import SignUp from "../views/auth/SignUp.vue";
 import AccessDenied from "../views/auth/AccessDenied.vue";
-import ContactUs from "../views/Home/ContactUs.vue";
-import NotFound from "../views/Home/NotFound.vue";
-import ProductCreate from "../views/Product/ProductCreate.vue";
-import ProductList from "../views/Product/ProductList.vue";
+import ContactUs from "../views/home/ContactUs.vue";
+import NotFound from "../views/home/NotFound.vue";
+import ProductCreate from "../views/product/ProductCreate.vue";
+import ProductList from "../views/product/ProductList.vue";
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
