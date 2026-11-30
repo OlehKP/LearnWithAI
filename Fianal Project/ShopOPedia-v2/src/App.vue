@@ -1,6 +1,6 @@
 <script setup>
 import { RouterView } from "vue-router";
-import { APP_ROUTE_NAMES } from "../constants/routeNames.js";
+import { APP_ROUTE_NAMES } from "./constants/routeNames.js";
 </script>
 
 <template>
